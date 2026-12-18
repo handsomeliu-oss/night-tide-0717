@@ -1,0 +1,149 @@
+{
+  "checkedAt": "2026-12-18T14:19:08.373Z",
+  "url": "https://handsomeliu-oss.github.io/night-tide-0717/",
+  "dns": {
+    "systemLookup": {
+      "ipv4": [
+        "198.18.0.165"
+      ],
+      "ipv6": [
+        "::ffff:198.18.0.165"
+      ]
+    },
+    "publicDns": {
+      "status": 0,
+      "ipv4": [
+        "185.199.109.153",
+        "185.199.108.153",
+        "185.199.111.153",
+        "185.199.110.153"
+      ],
+      "ttl": [
+        3600,
+        3600,
+        3600,
+        3600
+      ]
+    }
+  },
+  "certificate": {
+    "authorized": true,
+    "authorizationError": null,
+    "protocol": "TLSv1.3",
+    "subject": "*.github.io",
+    "issuer": "Let's Encrypt",
+    "issuerCommonName": "YR2",
+    "validFrom": "2026-11-28T23:45:45.000Z",
+    "validTo": "2027-02-26T23:45:44.000Z",
+    "fingerprint256": "8B:E5:75:50:D6:3D:66:8C:07:7E:57:EF:A6:7A:7F:2B:E6:61:18:F3:EC:F5:E2:9F:92:72:0E:69:E6:8A:05:5A"
+  },
+  "httpRedirect": {
+    "status": 301,
+    "location": "https://handsomeliu-oss.github.io/night-tide-0717/"
+  },
+  "page": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "server": "GitHub.com",
+    "strictTransportSecurity": "max-age=31556952",
+    "cacheControl": "max-age=600",
+    "lastModified": "Fri, 18 Dec 2026 14:17:54 GMT"
+  },
+  "metadata": {
+    "canonical": "https://handsomeliu-oss.github.io/night-tide-0717/",
+    "ogUrl": "https://handsomeliu-oss.github.io/night-tide-0717/",
+    "ogImage": "https://handsomeliu-oss.github.io/night-tide-0717/assets/share-cover.png",
+    "cspPresent": true
+  },
+  "resources": [
+    {
+      "path": "/night-tide-0717/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 9444,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/styles.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "contentLength": 21267,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/art.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "contentLength": 9899,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/audio.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "contentLength": 3587,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/app.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "contentLength": 8819,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/favicon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "contentLength": 417,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/assets/share-cover.png",
+      "status": 200,
+      "contentType": "image/png",
+      "contentLength": 888129,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/assets/audio/night-train.m4a",
+      "status": 200,
+      "contentType": "audio/mp4",
+      "contentLength": 867135,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/assets/audio/moonlit-sea.m4a",
+      "status": 200,
+      "contentType": "audio/mp4",
+      "contentLength": 988885,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/assets/audio/night-train.wav",
+      "status": 200,
+      "contentType": "audio/wav",
+      "contentLength": 7680044,
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "/night-tide-0717/assets/audio/moonlit-sea.wav",
+      "status": 200,
+      "contentType": "audio/wav",
+      "contentLength": 7680044,
+      "cacheControl": "max-age=600"
+    }
+  ],
+  "checks": {
+    "dnsResolved": true,
+    "tlsAuthorized": true,
+    "httpsStatusOk": true,
+    "httpRedirectsToHttps": true,
+    "hstsEnabled": true,
+    "allResourcesOk": true,
+    "metadataMatches": true,
+    "cspPresent": true,
+    "audioDeferred": true
+  },
+  "passed": true
+}
