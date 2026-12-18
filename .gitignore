@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+.DS_Store
+screenshots/_debug/
+screenshots/_applied/
+*.log
+.vercel/

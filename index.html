@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071426" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
+    <meta name="description" content="彤彤，展信安。" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <link rel="canonical" href="https://handsomeliu-oss.github.io/night-tide-0717/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://handsomeliu-oss.github.io/night-tide-0717/" />
+    <meta property="og:title" content="彤彤" />
+    <meta property="og:description" content="彤彤，展信安。" />
+    <meta property="og:image" content="https://handsomeliu-oss.github.io/night-tide-0717/assets/share-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <title>彤彤</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="journey" class="journey" data-stage="ticket">
+      <!-- 第一幕：神秘车票 -->
+      <section id="sceneTicket" class="scene scene-ticket is-active" data-scene="ticket" aria-label="神秘车票">
+        <div class="ticket-backdrop" aria-hidden="true">
+          <div class="sky-wash sky-wash-ticket"></div>
+          <canvas id="ticketStars" class="stars-canvas"></canvas>
+          <div class="celestial-moon moon-ticket"><span class="moon-halo"></span><span class="moon-core"></span></div>
+          <div class="cloud-band cloud-ticket-a"></div>
+          <div class="cloud-band cloud-ticket-b"></div>
+          <div class="ticket-shooting-star"></div>
+          <svg class="ticket-horizon-art" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <linearGradient id="ticketFar" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#173858" />
+                <stop offset="1" stop-color="#0a1b33" />
+              </linearGradient>
+              <linearGradient id="ticketSea" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#163854" stop-opacity=".72" />
+                <stop offset=".44" stop-color="#0a203a" stop-opacity=".9" />
+                <stop offset="1" stop-color="#06101e" />
+              </linearGradient>
+              <radialGradient id="ticketGlow" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#f8d693" stop-opacity=".75" />
+                <stop offset=".2" stop-color="#e6b370" stop-opacity=".28" />
+                <stop offset="1" stop-color="#e6b370" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="ticketMist" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#8fb9d0" stop-opacity="0" />
+                <stop offset=".5" stop-color="#a6cadb" stop-opacity=".28" />
+                <stop offset="1" stop-color="#8fb9d0" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <path d="M0 198 C120 180 218 206 322 176 C430 146 492 204 604 190 C716 176 778 140 900 166 C1038 194 1132 142 1248 166 C1334 183 1384 170 1440 158 L1440 380 L0 380Z" fill="url(#ticketFar)" opacity=".82" />
+            <path d="M0 234 C180 220 320 246 470 226 C650 203 814 242 1030 220 C1200 202 1320 226 1440 214 L1440 380 L0 380Z" fill="#0a1d35" opacity=".92" />
+            <rect x="0" y="234" width="1440" height="146" fill="url(#ticketSea)" />
+            <path d="M0 256 C200 250 310 262 520 254 C760 244 980 264 1200 252 C1320 246 1390 250 1440 253" fill="none" stroke="url(#ticketMist)" stroke-width="2" />
+            <path d="M40 291 C230 281 400 297 610 286 C850 274 1070 294 1390 281" fill="none" stroke="url(#ticketMist)" stroke-width="1.5" opacity=".8" />
+            <path d="M0 336 C280 316 520 346 780 328 C1020 312 1240 334 1440 318" fill="none" stroke="url(#ticketMist)" stroke-width="2" opacity=".5" />
+            <g opacity=".9">
+              <circle cx="1016" cy="273" r="58" fill="url(#ticketGlow)" />
+              <circle cx="1016" cy="273" r="2.4" fill="#ffe2a8" />
+              <path d="M946 274 C982 268 1050 268 1088 274" fill="none" stroke="#e4b674" stroke-opacity=".28" stroke-width="4" stroke-linecap="round" />
+              <path d="M930 279 C992 270 1060 270 1110 279" fill="none" stroke="#e4b674" stroke-opacity=".17" stroke-width="2" stroke-linecap="round" />
+            </g>
+            <g fill="#f4c77a" opacity=".7">
+              <circle cx="176" cy="263" r="1.4" /><circle cx="221" cy="258" r="1" /><circle cx="289" cy="264" r="1.2" />
+              <circle cx="349" cy="256" r=".9" /><circle cx="405" cy="265" r="1.2" /><circle cx="522" cy="261" r="1" />
+              <circle cx="656" cy="254" r="1.1" /><circle cx="719" cy="260" r=".9" /><circle cx="812" cy="256" r="1" />
+            </g>
+          </svg>
+          <div class="ticket-horizon-haze"></div>
+        </div>
+
+        <div class="ticket-stage">
+          <button id="ticketButton" class="ticket" type="button" aria-label="轻触车票，登上夜间列车">
+            <span class="ticket-shine" aria-hidden="true"></span>
+            <span class="ticket-fiber" aria-hidden="true"></span>
+            <span class="ticket-stub" aria-hidden="true">
+              <span class="stub-vertical">夜间列车</span>
+              <span class="stub-emblem">
+                <svg viewBox="0 0 64 44" aria-hidden="true">
+                  <path d="M4 24c8-8 14-8 22 0s14 8 22 0 10-7 12-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <path d="M9 32c7-6 12-6 19 0s13 6 20 0 9-5 12-2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".7" />
+                  <circle cx="43" cy="11" r="5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+              <span class="stub-number">07</span>
+            </span>
+            <span class="ticket-perforation" aria-hidden="true"></span>
+            <span class="ticket-main" aria-hidden="true">
+              <span class="ticket-topline">
+                <span>单程车票</span>
+                <span>编号 0717</span>
+              </span>
+              <span class="ticket-name-row">
+                <span class="ticket-label">乘车人</span>
+                <span class="ticket-name">彤彤</span>
+              </span>
+              <span class="ticket-route">
+                <span class="route-stop"><span class="route-dot"></span><span class="route-label">偶然</span></span>
+                <span class="route-line" aria-hidden="true">
+                  <svg viewBox="0 0 150 22">
+                    <path d="M2 12h126" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    <path d="M120 5l12 7-12 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="15" cy="12" r="3.2" fill="currentColor" />
+                    <circle cx="69" cy="12" r="2.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="route-stop route-stop-end"><span class="route-dot"></span><span class="route-label">第七码头</span></span>
+              </span>
+              <span class="ticket-bottomline">
+                <span>今夜 · 07车07号</span>
+                <span class="ticket-stamp">启程</span>
+              </span>
+            </span>
+          </button>
+        </div>
+        <p class="scene-hint ticket-hint">轻触车票</p>
+        <div class="ticket-flash" aria-hidden="true"></div>
+      </section>
+
+      <!-- 第二幕：夜间列车 -->
+      <section id="sceneTrain" class="scene scene-train" data-scene="train" aria-label="夜间列车" aria-hidden="true">
+        <div class="train-cabin" aria-hidden="true">
+          <div class="train-ceiling"></div>
+          <svg class="train-rack" viewBox="0 0 1440 150" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="rackBrass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f0d393" />
+                <stop offset=".25" stop-color="#b98643" />
+                <stop offset=".6" stop-color="#6e4628" />
+                <stop offset="1" stop-color="#d6aa60" />
+              </linearGradient>
+              <linearGradient id="rackWood" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#583426" />
+                <stop offset="1" stop-color="#22191a" />
+              </linearGradient>
+            </defs>
+            <path d="M0 20 C360 34 1080 34 1440 20 L1440 58 C1080 70 360 70 0 58Z" fill="url(#rackWood)" />
+            <path d="M0 58 C360 70 1080 70 1440 58" fill="none" stroke="url(#rackBrass)" stroke-width="8" />
+            <path d="M0 83 C360 96 1080 96 1440 83" fill="none" stroke="#a9783c" stroke-width="4" />
+            <g stroke="#b88a4c" stroke-width="2.2" opacity=".75">
+              <path d="M70 62 L30 112 M170 66 L132 119 M275 68 L242 124 M386 69 L356 127 M500 70 L472 128 M620 71 L594 130 M740 71 L766 130 M860 70 L886 128 M980 69 L1012 127 M1094 68 L1126 124 M1206 66 L1244 119 M1310 63 L1352 113" />
+              <path d="M30 112 C330 142 1110 142 1410 110" fill="none" stroke-width="3" />
+            </g>
+            <g fill="#d9ae66">
+              <circle cx="70" cy="62" r="5" /><circle cx="500" cy="70" r="5" /><circle cx="980" cy="69" r="5" /><circle cx="1370" cy="60" r="5" />
+            </g>
+          </svg>
+
+          <div class="train-lamps">
+            <span class="hanging-lamp lamp-one"><i class="lamp-cord"></i><i class="lamp-cap"></i><i class="lamp-shade"></i><i class="lamp-bulb"></i><i class="lamp-halo"></i></span>
+            <span class="hanging-lamp lamp-two"><i class="lamp-cord"></i><i class="lamp-cap"></i><i class="lamp-shade"></i><i class="lamp-bulb"></i><i class="lamp-halo"></i></span>
+            <span class="hanging-lamp lamp-three"><i class="lamp-cord"></i><i class="lamp-cap"></i><i class="lamp-shade"></i><i class="lamp-bulb"></i><i class="lamp-halo"></i></span>
+            <span class="hanging-lamp lamp-four"><i class="lamp-cord"></i><i class="lamp-cap"></i><i class="lamp-shade"></i><i class="lamp-bulb"></i><i class="lamp-halo"></i></span>
+          </div>
+
+          <div class="train-window-frame">
+            <div class="window-glass">
+              <canvas id="trainSky" class="train-sky-canvas"></canvas>
+              <div class="window-glass-reflection"></div>
+              <div class="window-warm-reflection"></div>
+            </div>
+            <div class="window-mullion mullion-left"></div>
+            <div class="window-mullion mullion-right"></div>
+            <span class="window-brass-corner corner-tl"></span>
+            <span class="window-brass-corner corner-tr"></span>
+            <span class="window-brass-corner corner-bl"></span>
+            <span class="window-brass-corner corner-br"></span>
+          </div>
+
+          <div class="train-seat-back">
+            <div class="seat-tufting"></div>
+            <div class="seat-piping"></div>
+          </div>
+          <div class="train-table">
+            <div class="table-rim"></div>
+            <div class="table-sheen"></div>
+          </div>
+        </div>
+
+        <button id="trainRouteButton" class="route-board" type="button" aria-label="下一站，第七码头；轻触到站">
+          <span class="route-board-frame" aria-hidden="true"></span>
+          <span class="route-board-inner">
+            <span id="arrivalPrefix" class="arrival-prefix">下一站</span>
+            <span class="arrival-name">第七码头</span>
+            <span id="arrivalAction" class="arrival-action">轻触到站</span>
+          </span>
+          <span class="route-board-lamp" aria-hidden="true"></span>
+        </button>
+
+        <button id="windowSpot" class="hotspot window-hotspot" type="button" aria-label="看看车窗外的夜色">
+          <span class="hotspot-glint glint-window" aria-hidden="true"></span>
+        </button>
+
+        <button id="teaSpot" class="train-object tea-object" type="button" aria-label="轻触温热的茶盏">
+          <span class="object-aura" aria-hidden="true"></span>
+          <svg viewBox="0 0 190 190" aria-hidden="true">
+            <defs>
+              <linearGradient id="cupBody" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f7e9cd" />
+                <stop offset=".52" stop-color="#d8b485" />
+                <stop offset="1" stop-color="#8e6547" />
+              </linearGradient>
+              <linearGradient id="saucerBody" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e1c091" />
+                <stop offset="1" stop-color="#6c4a35" />
+              </linearGradient>
+              <radialGradient id="teaSurface" cx=".42" cy=".36" r=".68">
+                <stop offset="0" stop-color="#d8ad68" />
+                <stop offset=".55" stop-color="#8c552f" />
+                <stop offset="1" stop-color="#4a2c20" />
+              </radialGradient>
+              <filter id="cupShadow" x="-30%" y="-30%" width="160%" height="180%">
+                <feGaussianBlur stdDeviation="7" />
+              </filter>
+            </defs>
+            <ellipse cx="100" cy="163" rx="70" ry="15" fill="#050b12" opacity=".55" filter="url(#cupShadow)" />
+            <g class="steam steam-one" fill="none" stroke="#f7e8cc" stroke-width="4" stroke-linecap="round" opacity=".68">
+              <path d="M82 74 C69 52 93 43 80 22 C76 15 77 9 82 3" />
+            </g>
+            <g class="steam steam-two" fill="none" stroke="#f7e8cc" stroke-width="3.2" stroke-linecap="round" opacity=".48">
+              <path d="M105 72 C119 53 97 42 112 21" />
+            </g>
+            <ellipse cx="99" cy="146" rx="67" ry="22" fill="url(#saucerBody)" />
+            <ellipse cx="99" cy="142" rx="61" ry="17" fill="#efd3a7" opacity=".55" />
+            <path d="M129 100 C170 95 171 140 128 140" fill="none" stroke="url(#cupBody)" stroke-width="12" stroke-linecap="round" />
+            <path d="M46 91 L57 137 C62 153 128 153 136 137 L147 91Z" fill="url(#cupBody)" />
+            <ellipse cx="96.5" cy="91" rx="50.5" ry="15" fill="#f6e5c6" />
+            <ellipse cx="96.5" cy="92" rx="42.5" ry="11" fill="url(#teaSurface)" />
+            <path d="M64 99 C78 113 113 116 131 99" fill="none" stroke="#fff3da" stroke-width="2" opacity=".38" />
+            <path d="M67 116 C83 126 110 126 126 114" fill="none" stroke="#6b432e" stroke-width="2" opacity=".28" />
+            <path d="M75 126h42" stroke="#9f704d" stroke-width="1.5" opacity=".4" />
+          </svg>
+        </button>
+
+        <button id="bookSpot" class="train-object book-object" type="button" aria-label="轻触桌上的旧书">
+          <span class="object-aura" aria-hidden="true"></span>
+          <svg viewBox="0 0 240 190" aria-hidden="true">
+            <defs>
+              <linearGradient id="bookCover" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6d3b38" />
+                <stop offset=".52" stop-color="#432a32" />
+                <stop offset="1" stop-color="#221b26" />
+              </linearGradient>
+              <linearGradient id="bookPages" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f6e8ce" />
+                <stop offset="1" stop-color="#b9966b" />
+              </linearGradient>
+              <filter id="bookShadow" x="-30%" y="-30%" width="170%" height="190%">
+                <feGaussianBlur stdDeviation="8" />
+              </filter>
+            </defs>
+            <ellipse cx="124" cy="154" rx="94" ry="18" fill="#04090f" opacity=".62" filter="url(#bookShadow)" />
+            <g transform="rotate(-5 120 96)">
+              <rect x="38" y="44" width="170" height="112" rx="6" fill="url(#bookPages)" />
+              <path d="M44 53 C92 46 150 48 202 56 L202 148 C150 142 94 143 44 149Z" fill="url(#bookCover)" />
+              <path d="M50 57 C48 82 48 118 50 143" fill="none" stroke="#b99a6e" stroke-width="3" opacity=".62" />
+              <path d="M58 64 C106 60 156 61 190 68" fill="none" stroke="#d7b981" stroke-width="1.3" opacity=".5" />
+              <path d="M58 136 C108 132 152 133 190 138" fill="none" stroke="#d7b981" stroke-width="1.2" opacity=".34" />
+              <g transform="translate(113 89)" opacity=".72">
+                <circle cx="12" cy="12" r="15" fill="none" stroke="#e0c38a" stroke-width="1.4" />
+                <path d="M2 14c5-5 9-5 14 0s9 5 14 0" fill="none" stroke="#e0c38a" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="17" cy="7" r="2.3" fill="#e0c38a" />
+              </g>
+            </g>
+            <g class="bookmark-ribbon">
+              <path d="M179 63 C184 83 182 111 186 135 L194 128 L201 139 C196 111 198 82 193 64Z" fill="#d7a19a" />
+              <path d="M183 67 C187 88 186 112 189 130" fill="none" stroke="#f1c9bd" stroke-width="1.2" opacity=".6" />
+            </g>
+          </svg>
+        </button>
+
+        <div id="trainWhisper" class="whisper train-whisper" role="status" aria-live="polite">
+          夜还长，轻触车里的微光。
+        </div>
+        <div class="scene-vignette"></div>
+      </section>
+
+      <!-- 第三幕：第七码头 -->
+      <section id="scenePier" class="scene scene-pier" data-scene="pier" aria-label="第七码头" aria-hidden="true">
+        <div class="pier-backdrop" aria-hidden="true">
+          <div class="sky-wash sky-wash-pier"></div>
+          <canvas id="pierStars" class="stars-canvas"></canvas>
+          <div class="celestial-moon moon-pier"><span class="moon-halo"></span><span class="moon-core"></span></div>
+          <div class="cloud-band cloud-pier-a"></div>
+          <div class="cloud-band cloud-pier-b"></div>
+          <div class="pier-horizon-glow"></div>
+          <div class="pier-sea-layer">
+            <canvas id="pierSea" class="pier-sea-canvas"></canvas>
+          </div>
+        </div>
+
+        <button id="lighthouseSpot" class="lighthouse-spot" type="button" aria-label="轻触远处的灯塔">
+          <span id="lighthouseBeam" class="lighthouse-beam" aria-hidden="true"></span>
+          <svg class="lighthouse-svg" viewBox="0 0 260 430" aria-hidden="true">
+            <defs>
+              <linearGradient id="lighthouseBody" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#caa79b" />
+                <stop offset=".38" stop-color="#f5e7d4" />
+                <stop offset=".78" stop-color="#c5b6ad" />
+                <stop offset="1" stop-color="#7f7380" />
+              </linearGradient>
+              <linearGradient id="lighthouseRed" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#7d2938" />
+                <stop offset=".42" stop-color="#c34f55" />
+                <stop offset=".8" stop-color="#8b3440" />
+                <stop offset="1" stop-color="#572936" />
+              </linearGradient>
+              <radialGradient id="lanternGlow" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#fff5c8" />
+                <stop offset=".34" stop-color="#ffd985" />
+                <stop offset="1" stop-color="#f1a94e" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="cliffFace" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#172b43" />
+                <stop offset="1" stop-color="#081526" />
+              </linearGradient>
+            </defs>
+            <circle cx="131" cy="100" r="54" fill="url(#lanternGlow)" class="lantern-halo" />
+            <path d="M12 373 C44 342 68 333 94 327 C116 322 134 314 157 314 C187 314 211 328 254 359 L258 430 L0 430Z" fill="url(#cliffFace)" />
+            <path d="M58 333 C92 318 108 322 128 317" fill="none" stroke="#6f7f92" stroke-opacity=".28" stroke-width="4" stroke-linecap="round" />
+            <path d="M90 354 C112 341 139 348 158 337" fill="none" stroke="#728397" stroke-opacity=".2" stroke-width="3" stroke-linecap="round" />
+            <path d="M109 151 L155 151 L171 313 L96 313Z" fill="url(#lighthouseBody)" />
+            <path d="M104 204 L161 204 L165 244 L101 244Z" fill="url(#lighthouseRed)" />
+            <path d="M99 270 L168 270 L171 313 L96 313Z" fill="url(#lighthouseRed)" opacity=".94" />
+            <path d="M106 315 L166 315 L174 330 L94 330Z" fill="#423642" />
+            <path d="M108 149 L157 149 L153 159 L112 159Z" fill="#3d3541" />
+            <rect x="105" y="137" width="55" height="13" rx="4" fill="#433844" />
+            <path d="M110 137 L110 120 L155 120 L155 137Z" fill="#ffdf93" opacity=".95" />
+            <path d="M110 120 L119 108 L146 108 L155 120Z" fill="url(#lighthouseRed)" />
+            <path d="M117 108 L122 96 L143 96 L148 108Z" fill="#292837" />
+            <circle cx="132.5" cy="82" r="5" fill="#e9c47d" />
+            <path d="M128 96 L128 108 M137 96 L137 108" stroke="#574452" stroke-width="2" />
+            <g stroke="#4a3d48" stroke-width="2.5" opacity=".74">
+              <path d="M108 151 L157 151 M109 120 L155 120 M98 313 L171 313" />
+              <path d="M119 160 L114 202 M146 160 L151 202 M111 245 L108 268 M153 245 L156 268" stroke-width="1.3" />
+            </g>
+            <rect x="125" y="274" width="12" height="22" rx="6" fill="#f4c476" opacity=".86" />
+            <circle cx="131" cy="287" r="14" fill="#f6bc5c" opacity=".15" />
+          </svg>
+        </button>
+
+        <div class="pier-structure" aria-hidden="true">
+          <svg class="canopy-art" viewBox="0 0 1440 190" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="canopyWood" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1b2334" />
+                <stop offset=".38" stop-color="#3f302f" />
+                <stop offset=".75" stop-color="#251f29" />
+                <stop offset="1" stop-color="#111a28" />
+              </linearGradient>
+              <linearGradient id="canopyEdge" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#9b7754" stop-opacity=".2" />
+                <stop offset=".5" stop-color="#f0cd8c" stop-opacity=".82" />
+                <stop offset="1" stop-color="#9b7754" stop-opacity=".2" />
+              </linearGradient>
+            </defs>
+            <path d="M0 0H1440V54 C1090 78 350 78 0 54Z" fill="url(#canopyWood)" />
+            <path d="M0 54 C350 78 1090 78 1440 54" fill="none" stroke="url(#canopyEdge)" stroke-width="5" />
+            <path d="M0 76 C420 104 1020 104 1440 76 L1440 88 C1020 116 420 116 0 88Z" fill="#151c2a" opacity=".94" />
+            <g fill="#caa56e" opacity=".46">
+              <circle cx="172" cy="65" r="4" /><circle cx="506" cy="74" r="4" /><circle cx="934" cy="74" r="4" /><circle cx="1268" cy="65" r="4" />
+            </g>
+            <g stroke="#987750" stroke-width="2" opacity=".45">
+              <path d="M270 88 C250 112 230 124 203 132 M1170 88 C1190 112 1210 124 1237 132" fill="none" />
+            </g>
+          </svg>
+          <div class="station-post post-left"><span class="post-lantern"></span></div>
+          <div class="station-post post-right"><span class="post-lantern"></span></div>
+          <div class="platform-railing"></div>
+          <div class="platform-floor"></div>
+        </div>
+
+        <div class="station-sign" aria-hidden="true">
+          <span class="sign-bracket sign-bracket-left"></span>
+          <span class="sign-bracket sign-bracket-right"></span>
+          <span class="sign-board">
+            <svg viewBox="0 0 54 22" aria-hidden="true">
+              <path d="M3 10c5-5 9-5 14 0s9 5 14 0 9-5 14 0 5 4 6 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="41" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span class="sign-title">第七码头</span>
+          </span>
+        </div>
+
+        <button id="clockSpot" class="pier-object clock-button" type="button" aria-label="轻触月台旧钟">
+          <span class="object-aura" aria-hidden="true"></span>
+          <svg viewBox="0 0 150 150" aria-hidden="true">
+            <defs>
+              <radialGradient id="clockFace" cx=".42" cy=".36" r=".72">
+                <stop offset="0" stop-color="#fff2d8" />
+                <stop offset=".7" stop-color="#d8bd93" />
+                <stop offset="1" stop-color="#8a6c50" />
+              </radialGradient>
+              <linearGradient id="clockBrass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f2d391" />
+                <stop offset=".42" stop-color="#9b6b37" />
+                <stop offset=".76" stop-color="#e0b66d" />
+                <stop offset="1" stop-color="#6d472c" />
+              </linearGradient>
+            </defs>
+            <path d="M58 10 C61 1 89 1 92 10" fill="none" stroke="#6a4a31" stroke-width="7" stroke-linecap="round" />
+            <circle cx="75" cy="79" r="62" fill="url(#clockBrass)" />
+            <circle cx="75" cy="79" r="54" fill="url(#clockFace)" stroke="#5d4433" stroke-width="2" />
+            <g stroke="#4d3c34" stroke-width="2.2" stroke-linecap="round">
+              <path d="M75 33v7 M110 43l-4 5 M125 79h-7 M110 114l-4-5 M75 125v-7 M40 114l4-5 M25 79h7 M40 43l4 5" />
+            </g>
+            <g stroke="#7f6652" stroke-width="1" opacity=".72">
+              <path d="M92 36l-2 4 M113 58l-4 2 M113 100l-4-2 M92 122l-2-4 M58 122l2-4 M37 100l4-2 M37 58l4 2 M58 36l2 4" />
+            </g>
+            <g class="clock-hands">
+              <path d="M75 79 L70 43" stroke="#302e35" stroke-width="5" stroke-linecap="round" />
+              <path d="M75 79 L111 57" stroke="#302e35" stroke-width="3.4" stroke-linecap="round" />
+              <circle cx="75" cy="79" r="5" fill="#a16f3c" />
+              <circle cx="75" cy="79" r="2" fill="#f4d89f" />
+            </g>
+            <path d="M68 84 C75 89 84 87 89 80" fill="none" stroke="#fff7e4" stroke-width="1.5" opacity=".42" />
+          </svg>
+        </button>
+
+        <div class="pier-bench">
+          <svg class="bench-svg" viewBox="0 0 470 250" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <defs>
+              <linearGradient id="benchWood" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#785242" />
+                <stop offset=".5" stop-color="#493638" />
+                <stop offset="1" stop-color="#24222e" />
+              </linearGradient>
+              <linearGradient id="benchEdge" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d0a170" />
+                <stop offset="1" stop-color="#6d4a3e" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="235" cy="232" rx="202" ry="12" fill="#030912" opacity=".52" />
+            <g fill="none" stroke="#22212b" stroke-width="12" stroke-linejoin="round">
+              <path d="M77 104 L59 229 M393 104 L411 229" />
+              <path d="M77 180 L393 180" stroke-width="9" />
+              <path d="M102 125 C147 151 144 188 98 218" stroke-width="9" />
+              <path d="M368 125 C323 151 326 188 372 218" stroke-width="9" />
+            </g>
+            <g fill="url(#benchWood)" stroke="#28232d" stroke-width="3">
+              <rect x="37" y="73" width="396" height="28" rx="8" transform="rotate(-3 235 87)" />
+              <rect x="35" y="107" width="400" height="31" rx="8" transform="rotate(-2 235 122)" />
+            </g>
+            <g fill="none" stroke="url(#benchEdge)" stroke-width="2" opacity=".62">
+              <path d="M49 77 C152 67 312 68 420 73" />
+              <path d="M47 113 C158 103 318 104 424 111" />
+            </g>
+            <g fill="url(#benchWood)" stroke="#28232d" stroke-width="3">
+              <rect x="25" y="151" width="420" height="29" rx="8" />
+              <rect x="18" y="174" width="434" height="26" rx="7" />
+            </g>
+            <g fill="none" stroke="url(#benchEdge)" stroke-width="2" opacity=".68">
+              <path d="M38 155 C162 147 318 148 432 154" />
+              <path d="M32 179 C158 171 322 172 438 179" />
+            </g>
+            <g fill="#c89b67" opacity=".7">
+              <circle cx="60" cy="82" r="3" /><circle cx="409" cy="105" r="3" /><circle cx="51" cy="163" r="3" /><circle cx="422" cy="165" r="3" />
+            </g>
+          </svg>
+          <button id="clueSpot" class="pier-object clue-spot" type="button" aria-label="轻触长椅上的纸条">
+            <span class="object-aura" aria-hidden="true"></span>
+            <svg viewBox="0 0 150 96" aria-hidden="true">
+              <ellipse cx="76" cy="84" rx="56" ry="8" fill="#050a11" opacity=".48" />
+              <g transform="rotate(-7 75 48)">
+                <path d="M18 35 L112 22 L128 70 L34 84Z" fill="#f3e5c9" stroke="#cfb78f" stroke-width="1.3" />
+                <path d="M112 22 L104 45 L86 31Z" fill="#d6c1a1" />
+                <path d="M35 51 C54 43 82 41 107 43" fill="none" stroke="#8c7465" stroke-width="1.6" opacity=".45" />
+                <path d="M39 61 C59 54 83 52 106 53" fill="none" stroke="#8c7465" stroke-width="1.4" opacity=".32" />
+                <path d="M43 70 C56 66 69 64 82 64" fill="none" stroke="#8c7465" stroke-width="1.3" opacity=".3" />
+              </g>
+              <g transform="translate(106 8)">
+                <ellipse cx="22" cy="17" rx="17" ry="12" fill="#8fb9be" opacity=".78" />
+                <ellipse cx="18" cy="13" rx="7" ry="4" fill="#e6f4ed" opacity=".62" />
+                <path d="M8 21 C16 29 30 29 37 19" fill="none" stroke="#d3e7df" stroke-width="2" opacity=".48" />
+              </g>
+            </svg>
+          </button>
+        </div>
+
+        <div id="pierSteps" class="pier-steps" aria-label="通往海边的七级台阶">
+          <button class="pier-step step-1" type="button" data-step="1" aria-label="第一级台阶"><span>1</span></button>
+          <button class="pier-step step-2" type="button" data-step="2" aria-label="第二级台阶"><span>2</span></button>
+          <button class="pier-step step-3" type="button" data-step="3" aria-label="第三级台阶"><span>3</span></button>
+          <button class="pier-step step-4" type="button" data-step="4" aria-label="第四级台阶"><span>4</span></button>
+          <button class="pier-step step-5" type="button" data-step="5" aria-label="第五级台阶"><span>5</span></button>
+          <button class="pier-step step-6" type="button" data-step="6" aria-label="第六级台阶"><span>6</span></button>
+          <button class="pier-step step-7" type="button" data-step="7" aria-label="第七级台阶"><span>7</span></button>
+        </div>
+
+        <div id="pierWhisper" class="whisper pier-whisper" role="status" aria-live="polite">
+          海风里，像藏着一张纸条。
+        </div>
+
+        <div id="clueCard" class="clue-card" role="dialog" aria-modal="true" aria-label="长椅上的纸条" aria-hidden="true">
+          <div class="clue-paper">
+            <span class="clue-paper-pin" aria-hidden="true"></span>
+            <p>等月光落在第七级台阶，沿着光往前走。</p>
+            <button id="clueClose" class="clue-close" type="button">收好纸条</button>
+          </div>
+        </div>
+        <div class="scene-vignette"></div>
+      </section>
+
+      <!-- 第四幕：专属终点与信件 -->
+      <section id="sceneShore" class="scene scene-shore" data-scene="shore" aria-label="专属终点" aria-hidden="true">
+        <div id="shoreBackdrop" class="shore-backdrop" aria-hidden="true">
+          <div class="shore-sky shore-sky-cool"></div>
+          <div id="shoreWarm" class="shore-sky shore-sky-warm"></div>
+          <canvas id="shoreCanvas" class="shore-canvas"></canvas>
+          <div class="celestial-moon moon-shore"><span class="moon-halo"></span><span class="moon-core"></span></div>
+          <div class="cloud-band cloud-shore-a"></div>
+          <div class="cloud-band cloud-shore-b"></div>
+          <svg class="shore-headland" viewBox="0 0 460 190" preserveAspectRatio="xMinYMax meet">
+            <defs>
+              <linearGradient id="headland" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#162b48" />
+                <stop offset="1" stop-color="#0c2039" />
+              </linearGradient>
+            </defs>
+            <path d="M0 150 C44 144 65 128 92 131 C126 134 143 105 178 110 C218 116 242 146 290 151 C350 157 408 165 460 162 L460 190 L0 190Z" fill="url(#headland)" />
+            <path d="M154 110 L158 70 L168 70 L173 112Z" fill="#283c55" />
+            <path d="M158 76 L168 76 L167 86 L159 86Z" fill="#d4b070" opacity=".62" />
+            <circle cx="163" cy="69" r="8" fill="#f3d38f" opacity=".16" />
+            <path d="M11 151 C58 148 98 149 142 153" fill="none" stroke="#8a9cb0" stroke-width="1.4" opacity=".22" />
+          </svg>
+          <div class="shore-haze"></div>
+        </div>
+
+        <div id="envelopeStage" class="envelope-stage">
+          <div class="driftwood-plinth" aria-hidden="true">
+            <svg viewBox="0 0 620 150" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="driftwoodTop" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#aa8974" />
+                  <stop offset=".28" stop-color="#725d59" />
+                  <stop offset=".68" stop-color="#493f47" />
+                  <stop offset="1" stop-color="#262c3a" />
+                </linearGradient>
+              </defs>
+              <path d="M25 41 C152 22 421 17 594 35 C613 38 618 55 607 71 L574 111 C567 123 548 129 526 130 L90 130 C62 128 43 118 34 105 L11 66 C2 52 9 45 25 41Z" fill="url(#driftwoodTop)" />
+              <g fill="none" stroke="#dab591" stroke-linecap="round" opacity=".25">
+                <path d="M62 52 C191 38 415 36 558 48" stroke-width="2" />
+                <path d="M84 71 C224 57 394 58 530 67" stroke-width="1.4" />
+                <path d="M122 92 C246 84 382 84 492 90" stroke-width="1.3" />
+                <path d="M176 52 C190 63 192 77 185 95 M433 47 C421 62 419 78 426 96" stroke-width="1.2" opacity=".8" />
+              </g>
+              <ellipse cx="532" cy="65" rx="19" ry="9" fill="none" stroke="#d4b190" stroke-width="2" opacity=".22" />
+            </svg>
+          </div>
+          <button id="envelopeButton" class="envelope" type="button" aria-label="轻触信封，展信">
+            <span class="envelope-shadow" aria-hidden="true"></span>
+            <span class="envelope-back" aria-hidden="true"></span>
+            <span class="envelope-letter-peek" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="envelope-body" aria-hidden="true">
+              <span class="envelope-paper-grain"></span>
+              <span class="envelope-wave"><svg viewBox="0 0 160 30"><path d="M3 14c16-11 27-11 43 0s27 11 43 0 27-11 43 0 16 9 25 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /><path d="M15 23c13-8 22-8 35 0s22 8 35 0 22-8 35 0 12 6 22 2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".65" /></svg></span>
+              <span class="envelope-address">彤彤，展信安。</span>
+              <span class="envelope-fold fold-left"></span>
+              <span class="envelope-fold fold-right"></span>
+              <span class="envelope-fold fold-bottom"></span>
+            </span>
+            <span class="envelope-flap" aria-hidden="true">
+              <span class="flap-front"></span>
+              <span class="flap-back"></span>
+              <span class="envelope-wax">
+                <svg viewBox="0 0 52 52">
+                  <circle cx="26" cy="26" r="23" fill="#a95f63" />
+                  <circle cx="26" cy="26" r="18" fill="none" stroke="#e2ad9d" stroke-width="1.2" opacity=".62" />
+                  <path d="M11 28c5-5 9-5 14 0s9 5 14 0 7-4 10-1" fill="none" stroke="#f0cbb9" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="35" cy="21" r="3" fill="none" stroke="#f0cbb9" stroke-width="1.5" />
+                </svg>
+              </span>
+            </span>
+          </button>
+          <p id="envelopeHint" class="scene-hint envelope-hint">轻触信封</p>
+        </div>
+
+        <div id="letterTheater" class="letter-theater" aria-hidden="true">
+          <article id="letterPaper" class="letter-paper" aria-label="彤彤，关于一场偶然的相遇" tabindex="-1">
+            <span class="paper-fiber" aria-hidden="true"></span>
+            <span class="paper-corner corner-tl" aria-hidden="true"></span>
+            <span class="paper-corner corner-br" aria-hidden="true"></span>
+            <div class="paper-mark" aria-hidden="true">
+              <svg viewBox="0 0 74 34">
+                <path d="M4 19c8-7 14-7 22 0s14 7 22 0 14-7 22 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                <circle cx="54" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="13" cy="8" r="1.4" fill="currentColor" opacity=".7" />
+              </svg>
+            </div>
+            <div id="letterContent" class="letter-content"></div>
+            <div class="paper-footer" aria-hidden="true">
+              <div id="letterDots" class="letter-dots"></div>
+              <span class="paper-wave-mark">〜</span>
+            </div>
+          </article>
+          <button id="continueButton" class="continue-button" type="button" disabled>继续</button>
+        </div>
+
+        <div id="endingLayer" class="ending-layer" aria-live="polite">
+          <p id="endingGreeting" class="ending-line ending-greeting">很高兴认识你，彤彤。</p>
+          <p id="endingFinal" class="ending-line ending-final">虽然我们认识的时间很短，但是因为你，我会开始期待明天。</p>
+        </div>
+        <div class="scene-vignette"></div>
+      </section>
+
+      <div id="transitionLayer" class="transition-layer" aria-hidden="true">
+        <canvas id="transitionCanvas"></canvas>
+        <div class="transition-flash"></div>
+        <div class="transition-streaks"></div>
+        <div class="transition-iris"></div>
+      </div>
+
+      <div class="global-controls">
+        <button id="soundToggle" class="icon-button sound-toggle" type="button" aria-label="开启声音" aria-pressed="false">
+          <svg class="sound-icon icon-muted" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M5 13h5l6-5v16l-6-5H5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M21 12l6 8M27 12l-6 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <svg class="sound-icon icon-on" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M5 13h5l6-5v16l-6-5H5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M20 11c3 3 3 7 0 10M23.5 7.5c5.5 5 5.5 12 0 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+        <button id="replayButton" class="icon-button replay-button" type="button" aria-label="重新开始旅程">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M25.5 12.5A10.5 10.5 0 1 0 26 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M25.8 7.8v5.4h-5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </main>
+
+    <audio id="audioTrain" preload="none" loop playsinline>
+      <source src="assets/audio/night-train.m4a" type="audio/mp4; codecs=mp4a.40.2" />
+      <source src="assets/audio/night-train.wav" type="audio/wav" />
+    </audio>
+    <audio id="audioSea" preload="none" loop playsinline>
+      <source src="assets/audio/moonlit-sea.m4a" type="audio/mp4; codecs=mp4a.40.2" />
+      <source src="assets/audio/moonlit-sea.wav" type="audio/wav" />
+    </audio>
+
+    <script src="art.js" defer></script>
+    <script src="audio.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
