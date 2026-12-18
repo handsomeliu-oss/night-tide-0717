@@ -21,7 +21,8 @@ test.describe('真实浏览器截图', () => {
     const outputDir = path.join(ROOT, 'screenshots');
     await fs.mkdir(outputDir, { recursive: true });
     const shot = async (name) => {
-      const file = path.join(outputDir, `${prefix}-${name}.png`);
+      const fileName = name.endsWith('.png') ? name : `${name}.png`;
+      const file = path.join(outputDir, `${prefix}-${fileName}`);
       await page.screenshot({ path: file, fullPage: false, animations: 'allow' });
       testInfo.attachments.push({ name: `${prefix}-${name}`, path: file, contentType: 'image/png' });
     };

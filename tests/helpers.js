@@ -65,7 +65,7 @@ async function tap(page, selector) {
   if (!box) throw new Error(`无法获取点击目标位置：${selector}`);
   const x = box.x + box.width / 2;
   const y = box.y + box.height / 2;
-  const touchEnabled = await page.evaluate(() => navigator.maxTouchPoints > 0 && 'ontouchstart' in window);
+  const touchEnabled = await page.evaluate(() => 'ontouchstart' in window || navigator.maxTouchPoints > 0);
   if (touchEnabled) await page.touchscreen.tap(x, y);
   else await page.mouse.click(x, y);
 }

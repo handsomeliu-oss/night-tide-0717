@@ -84,6 +84,9 @@ git push origin main
 curl -I https://handsomeliu-oss.github.io/night-tide-0717/
 curl -I https://handsomeliu-oss.github.io/night-tide-0717/styles.css
 curl -I https://handsomeliu-oss.github.io/night-tide-0717/assets/audio/night-train.m4a
+npm run audit:deployed
 ```
 
-预期均返回 `200`，主文档为 `text/html`，样式为 `text/css`，音频为 `audio/mp4`；证书由 GitHub Pages 提供且有效。线上完整测试结果见 `docs/WECHAT_TEST_REPORT.md` 与 `docs/TEST_REPORT.md`。
+预期均返回 `200`，主文档为 `text/html`，样式为 `text/css`，音频为 `audio/mp4`；证书由 GitHub Pages 提供且有效。`npm run audit:deployed` 会真实检查 DNS、TLS 证书、HTTP 到 HTTPS 的 301 跳转、11 个静态资源、HSTS、CSP 和按需音频标记，并将结果写入 `docs/deployed-audit.json`。
+
+线上完整测试结果见 `docs/WECHAT_TEST_REPORT.md` 与 `docs/TEST_REPORT.md`。其中会明确区分“真实浏览器引擎 + 微信 UA / 手机视口”的自动化测试与“实体手机微信内”的真机测试；未实际完成的真机验收不会写成已通过。

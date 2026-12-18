@@ -2887,6 +2887,10 @@ h3 {
   animation-delay: 0.62s;
 }
 
+.letter-paragraph.is-final .final-clause {
+  display: block;
+}
+
 .letter-content.is-revealing-final .letter-paragraph.is-final {
   filter: blur(0);
 }
@@ -3053,6 +3057,11 @@ h3 {
   letter-spacing: 0.06em;
   line-height: 1.78;
   text-wrap: balance;
+}
+
+.ending-final .final-clause {
+  display: block;
+  white-space: nowrap;
 }
 
 .ending-line.is-visible {

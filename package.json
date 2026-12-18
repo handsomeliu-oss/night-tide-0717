@@ -11,7 +11,8 @@
     "test:compat": "playwright test tests/compatibility.spec.js",
     "test:chromium": "playwright test --project=chromium-desktop --project=chrome-stable-desktop --project=chromium-wechat-android --project=chromium-small-320",
     "test:webkit": "playwright test --project=webkit-wechat-ios",
-    "test:deployed": "BASE_URL=https://handsomeliu-oss.github.io/night-tide-0717/ playwright test tests/deployed.spec.js --project=chromium-desktop --project=chrome-stable-desktop --project=chromium-wechat-android --project=webkit-wechat-ios",
+    "test:deployed": "BASE_URL=https://handsomeliu-oss.github.io/night-tide-0717/ playwright test tests/compatibility.spec.js tests/journey.spec.js --project=chromium-desktop --project=chrome-stable-desktop --project=chromium-wechat-android --project=webkit-wechat-ios",
+    "audit:deployed": "node scripts/audit-deployed.mjs",
     "screenshots": "playwright test tests/screenshots.spec.js --project=chromium-desktop --project=chromium-wechat-android --workers=1",
     "verify:letter": "node scripts/verify-letter.mjs"
   },

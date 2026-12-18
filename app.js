@@ -68,6 +68,7 @@
   ];
 
   const LAST_PAGE = LETTER_PAGES.length - 1;
+  const FINAL_CLAUSES = ['虽然我们认识的时间很短，', '但是因为你，', '我会开始期待明天。'];
   const SCENE_ORDER = ['ticket', 'train', 'pier', 'shore'];
   const TRAIN_INITIAL_WHISPER = '夜还长，轻触车里的微光。';
   const PIER_INITIAL_WHISPER = '海风里，像藏着一张纸条。';
@@ -603,7 +604,16 @@
         element.style.setProperty('--i', String(paragraphIndex));
         paragraphIndex += 1;
       }
-      element.textContent = block.text;
+      if (block.final && FINAL_CLAUSES.join('') === block.text) {
+        FINAL_CLAUSES.forEach((clause) => {
+          const span = document.createElement('span');
+          span.className = 'final-clause';
+          span.textContent = clause;
+          element.appendChild(span);
+        });
+      } else {
+        element.textContent = block.text;
+      }
       dom.letterContent.appendChild(element);
     });
 

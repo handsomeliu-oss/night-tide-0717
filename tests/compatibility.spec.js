@@ -261,6 +261,7 @@ test.describe('兼容性、音频与加载', () => {
 
   test('移动端触摸目标可用，安全区与微信环境标记完整', async ({ page, baseURL }, testInfo) => {
     const diagnostics = await openJourney(page, baseURL);
+    await page.waitForTimeout(2200);
     const env = await page.evaluate(() => ({
       ua: navigator.userAgent,
       touchPoints: navigator.maxTouchPoints,
